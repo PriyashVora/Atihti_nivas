@@ -1,0 +1,101 @@
+.mybookings-page {
+  width: 100%;
+  box-sizing: border-box;
+  padding-bottom: 24px;
+}
+
+/* panel title */
+.panel h2 {
+  margin: 0 0 18px 0;
+  font-size: 20px;
+}
+
+/* table container */
+.table-wrap {
+  overflow-x: auto;
+}
+
+/* bookings table */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+  min-width: 760px; /* allow overflow on small screens */
+}
+
+.bookings-table thead th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #344054;
+  border-bottom: 1px solid #f1f1f1;
+  background: rgba(255,255,255,0.6);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.bookings-table tbody td {
+  padding: 14px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f6f6f6;
+  color: #0f172a;
+}
+
+/* status pills */
+.status-pill {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  color: #fff;
+}
+
+/* statuses */
+.status-checked-in { background: #0ea5a4; }  /* teal */
+.status-pending { background: #f59e0b; }     /* amber */
+.status-confirmed { background: #16a34a; }   /* green */
+.status-cancelled { background: #ef4444; }   /* red */
+.status-completed { background: #0ea5a4; }
+
+/* actions */
+.actions-cell {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  color: #0f172a;
+}
+
+/* empty state */
+.bookings-table .empty {
+  text-align: center;
+  padding: 30px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .bookings-table thead th { font-size: 13px; padding: 10px; }
+  .bookings-table tbody td { padding: 10px; font-size: 14px; }
+}

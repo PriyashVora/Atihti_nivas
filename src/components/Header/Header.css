@@ -1,0 +1,28 @@
+.guest-header{
+  position: fixed;
+  top:0; left:0; right:0;
+  height:60px;
+  background:#fff;
+  border-bottom:1px solid #e6e6e6;
+  display:flex;
+  align-items:center;
+  padding:0 20px;
+  z-index:1000;
+}
+.header-left{ 
+  display:flex; 
+  align-items:center; 
+  gap:100px; 
+}
+
+
+.logo{ 
+  color:#b91c1c; 
+  font-weight:700; 
+}
+.dashboard-title{ 
+  margin:0; 
+  font-size:18px; 
+  font-weight:600; 
+  color:#111; 
+}

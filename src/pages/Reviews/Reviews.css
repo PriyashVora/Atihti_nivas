@@ -1,0 +1,90 @@
+.reviews-page {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.panel h2 {
+  margin-bottom: 6px;
+}
+
+.muted {
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.reviews-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.reviews-table th,
+.reviews-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e6e6e6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.reviews-table th {
+  background: #f9fafb;
+  font-weight: 700;
+  color: #374151;
+}
+
+.reviews-table tr:last-child td {
+  border-bottom: none;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 60px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+select {
+  padding: 6px;
+  font-size: 14px;
+}
+
+.btn {
+  margin-right: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.status {
+  padding: 20px;
+  text-align: center;
+}
+
+.status.error {
+  color: red;
+}
+
+.empty {
+  padding: 18px;
+  background: #fff7ed;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+}
